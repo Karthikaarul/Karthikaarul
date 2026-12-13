@@ -42,14 +42,7 @@
 
 ---
 
-### 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mukilan03h&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mukilan03h&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ### 🌱 Currently Exploring
 
